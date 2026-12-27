@@ -23,7 +23,7 @@ Terraform atom that manages an AWS Lambda **event source mapping** — wiring a 
 
 ```hcl
 module "sqs_to_lambda" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "prod"
@@ -40,7 +40,7 @@ For a stream-based source (DynamoDB Streams / Kinesis), also set `starting_posit
 
 ```hcl
 module "stream_to_lambda" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "prod"
@@ -56,7 +56,7 @@ For an SQS mapping where the Lambda reports partial-batch failures (only failed 
 
 ```hcl
 module "sqs_to_lambda_partial_failures" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-event-source-mapping-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "prod"
